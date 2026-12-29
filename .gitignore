@@ -1,0 +1,13 @@
+﻿# Ambiente virtual
+.venv/
+
+# Arquivos Python temporários
+__pycache__/
+*.py[cod]
+
+# Cache dos testes
+.pytest_cache/
+
+# Chaves e configurações secretas
+.env
+.streamlit/secrets.toml
